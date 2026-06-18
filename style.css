@@ -1,0 +1,203 @@
+*{
+    margin: 0;
+    padding: 2px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+/* Header Styles */
+header {
+    background-color: #222;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+nav {
+    margin-top: 10px;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+}
+nav a:hover {
+    color: #4CAF50;
+}
+/*Main */
+main {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+}
+/*hero section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.content{
+    width:60%;
+}
+
+.content h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.content h3{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.content p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.btn{
+    text-decoration:none;
+    background:#BFA58A;
+    color:white;
+    padding:12px 25px;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#388E3C;
+}
+
+.image img{
+    width:250px;
+    border-radius:50%;
+}
+
+/* Sections */
+section{
+    background:white;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+section h2{
+    margin-bottom:15px;
+    border-bottom:2px solid #ddd;
+    padding-bottom:5px;
+}
+
+/* Skills */
+.skill{
+    margin-bottom:15px;
+}
+
+.skills-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-box{
+    background: #BFA58A;
+    color: black;
+    padding: 10px 20px;
+    border:1px solid #161515;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition:transform 0.3s;
+}
+.skill-box:hover{
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+
+/* Projects */
+.project{
+    margin-bottom:15px;
+}
+
+.project-card{
+    background: #BFA58A;
+    border: 1px solid #161515;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition:transform 0.3s;
+}
+
+.project-card:hover{
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    main{
+        width:95%;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .content{
+        width:100%;
+        margin-bottom:20px;
+    }
+
+    .image img{
+        width:180px;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+}
+.social-link a{
+    color: #060606;
+    text-decoration: none;
+    margin-left: 10px;
+    }
+
+    .social-link a:hover{
+    color: #388E3C;
+    }
+.contact-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:5px 0;
+}
+
+
+.contact-item a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+.contact-item a:hover{
+    color:#4CAF50;
+}
